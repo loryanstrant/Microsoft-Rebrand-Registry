@@ -59,6 +59,16 @@
       ]
     },
     {
+      "local": "src/assets/logos/azure-catalyst.svg",
+      "upstream": "logos/azure-migrate/10281-icon-service-azure-migrate.svg",
+      "format": "svg",
+      "upstreamProduct": "Azure Migrate",
+      "upstreamSlug": "azure-migrate",
+      "products": [
+        "azure-catalyst"
+      ]
+    },
+    {
       "local": "src/assets/logos/azure-cosmos-db.svg",
       "upstream": "logos/azure-cosmos-db/10121-icon-service-azure-cosmos-db.svg",
       "format": "svg",

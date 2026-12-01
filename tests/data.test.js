@@ -148,11 +148,11 @@ test('product letters support alphabetical navigation', () => {
   assert.equal(productLetter('Microsoft Entra ID'), 'E');
   assert.equal(productLetter('365 Copilot'), '#');
 });
-test('expanded registry contains 82 products and 1 resource in alphabetical sections', () => {
+test('expanded registry contains 83 products and 1 resource in alphabetical sections', () => {
   const resources = data.products.filter(({ kind }) => kind === 'resource');
   assert.equal(resources.length, 1);
-  assert.equal(data.products.length - resources.length, 82);
-  assert.equal(data.products.length, 83);
+  assert.equal(data.products.length - resources.length, 83);
+  assert.equal(data.products.length, 84);
   assert.equal(data.products.some(({ id }) => id === 'microsoft-lens'), false);
   const groups = alphabeticalProducts(data.products.map(product => ({ product })));
   const letters = [...new Set(groups.map(group => productLetter(group.product.name)))];
@@ -337,6 +337,15 @@ test('the roadmap keeps all three of its names', () => {
     'AI at Work Roadmap'
   ]);
   assert.equal(roadmap.periods.at(-1).start, '2026-08-25');
+});
+test('Azure Catalyst preserves its Azure Migrate history', () => {
+  const product = data.products.find(({ id }) => id === 'azure-catalyst');
+  assert.equal(product.name, 'Azure Catalyst');
+  assert.deepEqual(product.periods.map(({ name }) => name), ['Azure Migrate', 'Azure Catalyst']);
+  assert.equal(product.periods[0].start, '2017-09-25');
+  assert.equal(product.periods[0].end, '2026-11-17');
+  assert.equal(product.periods[1].start, '2026-11-17');
+  assert.ok(product.periods[1].sources.includes('azure-catalyst-product'));
 });
 test('the Show control offers both name status and entry type', () => {
   assert.match(page, /<label><span>Show<\/span><select id="show">/);
