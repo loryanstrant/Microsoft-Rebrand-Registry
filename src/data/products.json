@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-10-07",
+  "asOf": "2026-12-01",
   "methodology": "Dates are inclusive starts and exclusive ends. Month-only evidence is normalized to the first of that month for duration calculations while its precision remains visible.",
   "products": [
     {
@@ -3666,6 +3666,49 @@
         "alt": "Skype for Business Server logo",
         "source": "https://commons.wikimedia.org/wiki/File:Skype-for-Business.svg"
       }
+    },
+    {
+      "id": "azure-catalyst",
+      "name": "Azure Catalyst",
+      "family": "Migration and modernization",
+      "periods": [
+        {
+          "id": "catalyst-azure-migrate",
+          "name": "Azure Migrate",
+          "start": "2017-09-25",
+          "end": "2026-11-17",
+          "startPrecision": "day",
+          "endPrecision": "day",
+          "startQualifier": "announced",
+          "endQualifier": "announced",
+          "sources": [
+            "azure-migrate-announcement",
+            "azure-migrate-ga",
+            "azure-catalyst-product"
+          ]
+        },
+        {
+          "id": "catalyst-current",
+          "name": "Azure Catalyst",
+          "start": "2026-11-17",
+          "end": null,
+          "startPrecision": "day",
+          "endPrecision": null,
+          "startQualifier": "announced",
+          "endQualifier": null,
+          "sources": [
+            "azure-catalyst-launch",
+            "azure-catalyst-product",
+            "azure-catalyst-tech-community",
+            "azure-catalyst-whats-new"
+          ]
+        }
+      ],
+      "logo": {
+        "src": "src/assets/logos/azure-catalyst.svg",
+        "alt": "Azure Catalyst logo",
+        "source": "https://www.mscloudlogos.com"
+      }
     }
   ],
   "sources": [
@@ -4851,6 +4894,48 @@
       "publisher": "Microsoft Learn",
       "published": "2025-07-01",
       "url": "https://learn.microsoft.com/en-us/lifecycle/products/skype-for-business-server-subscription-edition"
+    },
+    {
+      "id": "azure-migrate-announcement",
+      "title": "Announcing Azure Migrate",
+      "publisher": "Microsoft Azure Blog",
+      "published": "2017-09-25",
+      "url": "https://azure.microsoft.com/en-us/blog/announcing-azure-migrate/"
+    },
+    {
+      "id": "azure-migrate-ga",
+      "title": "Confidently plan your cloud migration: Azure Migrate is now generally available!",
+      "publisher": "Microsoft Azure Blog",
+      "published": "2018-02-28",
+      "url": "https://azure.microsoft.com/en-us/blog/confidently-plan-your-cloud-migration-azure-migrate-is-now-generally-available/"
+    },
+    {
+      "id": "azure-catalyst-launch",
+      "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+      "publisher": "Microsoft Azure Blog",
+      "published": "2026-11-17",
+      "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/"
+    },
+    {
+      "id": "azure-catalyst-product",
+      "title": "Azure Catalyst (formerly Azure Migrate)",
+      "publisher": "Microsoft Azure",
+      "published": "2026-11-17",
+      "url": "https://azure.microsoft.com/en-us/products/catalyst"
+    },
+    {
+      "id": "azure-catalyst-tech-community",
+      "title": "Azure Catalyst: one connected, agent-led modernization experience across apps, data, and infra",
+      "publisher": "Microsoft Community Hub",
+      "published": "2026-11-17",
+      "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-catalyst-one-connected-agent-led-modernization-experience-across-apps-data/4573988"
+    },
+    {
+      "id": "azure-catalyst-whats-new",
+      "title": "What's new in Azure Catalyst",
+      "publisher": "Microsoft Learn",
+      "published": "2026-11-26",
+      "url": "https://learn.microsoft.com/en-us/azure/migrate/whats-new"
     }
   ]
 }
