@@ -1,0 +1,758 @@
+{
+  "schema_version": "1.0",
+  "repository": "Microsoft-Rebrand-Registry",
+  "identity": {
+    "description": "A static, accessible proof of concept for exploring the names and visual identities Microsoft products have accumulated over time, from the cloud to the console. The primary view is a research table with inline duration bars; a timeline is available as a secondary view.",
+    "default_branch": "main",
+    "languages": {
+      "JavaScript": 12
+    },
+    "topics": [],
+    "licence": "",
+    "file_count": 106
+  },
+  "start_here": {
+    "readme": "README.md",
+    "agents_md": "AGENTS.md",
+    "entry_points": [],
+    "decision_records": [],
+    "build_config": [
+      "package.json"
+    ],
+    "source_roots": [
+      "src",
+      "scripts"
+    ]
+  },
+  "documentation": [
+    {
+      "path": "README.md",
+      "title": "The Rebrand Registry",
+      "lines": 63,
+      "headings": [
+        {
+          "level": 2,
+          "text": "Data methodology",
+          "anchor": "data-methodology"
+        },
+        {
+          "level": 2,
+          "text": "Analysis",
+          "anchor": "analysis"
+        },
+        {
+          "level": 2,
+          "text": "Contribute",
+          "anchor": "contribute"
+        },
+        {
+          "level": 3,
+          "text": "Contributor acknowledgements",
+          "anchor": "contributor-acknowledgements"
+        },
+        {
+          "level": 2,
+          "text": "Technical documentation",
+          "anchor": "technical-documentation"
+        }
+      ]
+    },
+    {
+      "path": "TECHNICAL.md",
+      "title": "Technical guide",
+      "lines": 108,
+      "headings": [
+        {
+          "level": 2,
+          "text": "Run locally",
+          "anchor": "run-locally"
+        },
+        {
+          "level": 2,
+          "text": "Validate and test",
+          "anchor": "validate-and-test"
+        },
+        {
+          "level": 2,
+          "text": "Authoritative logo sync",
+          "anchor": "authoritative-logo-sync"
+        },
+        {
+          "level": 2,
+          "text": "Dataset shape",
+          "anchor": "dataset-shape"
+        },
+        {
+          "level": 2,
+          "text": "Analysis calculations",
+          "anchor": "analysis-calculations"
+        },
+        {
+          "level": 2,
+          "text": "Azure Static Web Apps",
+          "anchor": "azure-static-web-apps"
+        },
+        {
+          "level": 2,
+          "text": "Accessibility implementation",
+          "anchor": "accessibility-implementation"
+        }
+      ]
+    },
+    {
+      "path": "docs/specs/authoritative-logo-sync.md",
+      "title": "Authoritative logo sync from MicrosoftCloudLogos",
+      "lines": 143,
+      "headings": [
+        {
+          "level": 2,
+          "text": "Problem",
+          "anchor": "problem"
+        },
+        {
+          "level": 2,
+          "text": "Approach",
+          "anchor": "approach"
+        },
+        {
+          "level": 3,
+          "text": "The source contract is logos/, not a generated manifest",
+          "anchor": "the-source-contract-is-logos-not-a-generated-manifest"
+        },
+        {
+          "level": 3,
+          "text": "Explicit mappings, with one narrow fallback",
+          "anchor": "explicit-mappings-with-one-narrow-fallback"
+        },
+        {
+          "level": 3,
+          "text": "Validation targets the two sizes the site renders",
+          "anchor": "validation-targets-the-two-sizes-the-site-renders"
+        },
+        {
+          "level": 3,
+          "text": "Review evidence",
+          "anchor": "review-evidence"
+        },
+        {
+          "level": 2,
+          "text": "Flow",
+          "anchor": "flow"
+        },
+        {
+          "level": 2,
+          "text": "Acceptance criteria",
+          "anchor": "acceptance-criteria"
+        },
+        {
+          "level": 3,
+          "text": "Sync",
+          "anchor": "sync"
+        },
+        {
+          "level": 3,
+          "text": "Validation",
+          "anchor": "validation"
+        },
+        {
+          "level": 3,
+          "text": "Manifest",
+          "anchor": "manifest"
+        },
+        {
+          "level": 3,
+          "text": "Workflow",
+          "anchor": "workflow"
+        },
+        {
+          "level": 2,
+          "text": "UX impact",
+          "anchor": "ux-impact"
+        },
+        {
+          "level": 2,
+          "text": "Risks",
+          "anchor": "risks"
+        },
+        {
+          "level": 2,
+          "text": "Verification performed",
+          "anchor": "verification-performed"
+        }
+      ]
+    },
+    {
+      "path": "docs/specs/copilot-convergence-and-ai-at-work-roadmap.md",
+      "title": "Copilot convergence and the AI at Work Roadmap",
+      "lines": 147,
+      "headings": [
+        {
+          "level": 2,
+          "text": "Problem",
+          "anchor": "problem"
+        },
+        {
+          "level": 3,
+          "text": "1. Copilot",
+          "anchor": "1-copilot"
+        },
+        {
+          "level": 3,
+          "text": "2. The AI at Work Roadmap",
+          "anchor": "2-the-ai-at-work-roadmap"
+        },
+        {
+          "level": 2,
+          "text": "Approach",
+          "anchor": "approach"
+        },
+        {
+          "level": 2,
+          "text": "Flow",
+          "anchor": "flow"
+        },
+        {
+          "level": 2,
+          "text": "Acceptance criteria",
+          "anchor": "acceptance-criteria"
+        },
+        {
+          "level": 3,
+          "text": "Data",
+          "anchor": "data"
+        },
+        {
+          "level": 3,
+          "text": "Schema and validation",
+          "anchor": "schema-and-validation"
+        },
+        {
+          "level": 3,
+          "text": "Interface",
+          "anchor": "interface"
+        },
+        {
+          "level": 3,
+          "text": "Copy",
+          "anchor": "copy"
+        },
+        {
+          "level": 3,
+          "text": "Tests",
+          "anchor": "tests"
+        },
+        {
+          "level": 2,
+          "text": "Non-goals",
+          "anchor": "non-goals"
+        },
+        {
+          "level": 2,
+          "text": "Sources",
+          "anchor": "sources"
+        },
+        {
+          "level": 3,
+          "text": "Notes on evidence",
+          "anchor": "notes-on-evidence"
+        },
+        {
+          "level": 2,
+          "text": "Logos",
+          "anchor": "logos"
+        }
+      ]
+    },
+    {
+      "path": "docs/specs/footer-community-issues-boomerang-club.md",
+      "title": "Footer fix, community issues, and The Boomerang Club",
+      "lines": 101,
+      "headings": [
+        {
+          "level": 2,
+          "text": "Problem",
+          "anchor": "problem"
+        },
+        {
+          "level": 3,
+          "text": "1. The footer wraps badly",
+          "anchor": "1-the-footer-wraps-badly"
+        },
+        {
+          "level": 3,
+          "text": "2. Four community issues are open on GitHub",
+          "anchor": "2-four-community-issues-are-open-on-github"
+        },
+        {
+          "level": 3,
+          "text": "3. The Copilot saga has nowhere to live",
+          "anchor": "3-the-copilot-saga-has-nowhere-to-live"
+        },
+        {
+          "level": 2,
+          "text": "Flow",
+          "anchor": "flow"
+        },
+        {
+          "level": 2,
+          "text": "Acceptance criteria",
+          "anchor": "acceptance-criteria"
+        },
+        {
+          "level": 3,
+          "text": "Footer",
+          "anchor": "footer"
+        },
+        {
+          "level": 3,
+          "text": "Data",
+          "anchor": "data"
+        },
+        {
+          "level": 3,
+          "text": "The Boomerang Club",
+          "anchor": "the-boomerang-club"
+        },
+        {
+          "level": 3,
+          "text": "Tests and counts",
+          "anchor": "tests-and-counts"
+        },
+        {
+          "level": 2,
+          "text": "Non-goals",
+          "anchor": "non-goals"
+        },
+        {
+          "level": 2,
+          "text": "Sources",
+          "anchor": "sources"
+        },
+        {
+          "level": 3,
+          "text": "Notes on evidence",
+          "anchor": "notes-on-evidence"
+        },
+        {
+          "level": 2,
+          "text": "Open risks",
+          "anchor": "open-risks"
+        }
+      ]
+    },
+    {
+      "path": "docs/specs/xbox-gaming-brands.md",
+      "title": "Xbox enters the registry, and the registry stops being about the cloud",
+      "lines": 116,
+      "headings": [
+        {
+          "level": 2,
+          "text": "Problem",
+          "anchor": "problem"
+        },
+        {
+          "level": 2,
+          "text": "Approach",
+          "anchor": "approach"
+        },
+        {
+          "level": 2,
+          "text": "Flow",
+          "anchor": "flow"
+        },
+        {
+          "level": 2,
+          "text": "Acceptance criteria",
+          "anchor": "acceptance-criteria"
+        },
+        {
+          "level": 3,
+          "text": "Data",
+          "anchor": "data"
+        },
+        {
+          "level": 3,
+          "text": "Logos",
+          "anchor": "logos"
+        },
+        {
+          "level": 3,
+          "text": "Interface and copy",
+          "anchor": "interface-and-copy"
+        },
+        {
+          "level": 3,
+          "text": "Tests and counts",
+          "anchor": "tests-and-counts"
+        },
+        {
+          "level": 2,
+          "text": "Non-goals",
+          "anchor": "non-goals"
+        },
+        {
+          "level": 2,
+          "text": "Sources",
+          "anchor": "sources"
+        },
+        {
+          "level": 3,
+          "text": "Notes on evidence",
+          "anchor": "notes-on-evidence"
+        },
+        {
+          "level": 2,
+          "text": "Open risks",
+          "anchor": "open-risks"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "source_roots": [
+      "src",
+      "scripts"
+    ],
+    "symbol_source": "repomix (tree-sitter signatures)",
+    "routes": [],
+    "files": [
+      {
+        "path": "scripts/render-logo-preview.js",
+        "symbols": [
+          {
+            "kind": "function",
+            "name": "escapeHtml",
+            "parent": "",
+            "signature": "function escapeHtml(value)"
+          },
+          {
+            "kind": "function",
+            "name": "buildPreview",
+            "parent": "",
+            "signature": "export async function buildPreview("
+          },
+          {
+            "kind": "function",
+            "name": "argument",
+            "parent": "",
+            "signature": "function argument(name, fallback = null)"
+          }
+        ]
+      },
+      {
+        "path": "scripts/sync-authoritative-logos.js",
+        "symbols": [
+          {
+            "kind": "function",
+            "name": "findMappingConflicts",
+            "parent": "",
+            "signature": "export function findMappingConflicts(config)"
+          },
+          {
+            "kind": "function",
+            "name": "readIfFile",
+            "parent": "",
+            "signature": "async function readIfFile(file)"
+          },
+          {
+            "kind": "function",
+            "name": "findRelocated",
+            "parent": "",
+            "signature": "async function findRelocated(sourceDir, entry, assetRoot)"
+          },
+          {
+            "kind": "function",
+            "name": "syncLogos",
+            "parent": "",
+            "signature": "export async function syncLogos("
+          },
+          {
+            "kind": "function",
+            "name": "argument",
+            "parent": "",
+            "signature": "function argument(name, fallback = null)"
+          }
+        ]
+      },
+      {
+        "path": "scripts/validate-logos.js",
+        "symbols": [
+          {
+            "kind": "function",
+            "name": "loadConfig",
+            "parent": "",
+            "signature": "export async function loadConfig()"
+          },
+          {
+            "kind": "function",
+            "name": "readPng",
+            "parent": "",
+            "signature": "export function readPng(buffer)"
+          },
+          {
+            "kind": "function",
+            "name": "visibleBounds",
+            "parent": "",
+            "signature": "export function visibleBounds(png)"
+          },
+          {
+            "kind": "function",
+            "name": "readSvg",
+            "parent": "",
+            "signature": "export function readSvg(text)"
+          },
+          {
+            "kind": "function",
+            "name": "checkAsset",
+            "parent": "",
+            "signature": "export function checkAsset(name, buffer, rules)"
+          },
+          {
+            "kind": "function",
+            "name": "rulesFor",
+            "parent": "",
+            "signature": "export function rulesFor(config, entry)"
+          },
+          {
+            "kind": "function",
+            "name": "validateLogos",
+            "parent": "",
+            "signature": "export async function validateLogos("
+          }
+        ]
+      },
+      {
+        "path": "src/analysis.js",
+        "symbols": [
+          {
+            "kind": "function",
+            "name": "median",
+            "parent": "",
+            "signature": "export function median(values)"
+          },
+          {
+            "kind": "function",
+            "name": "normalise",
+            "parent": "",
+            "signature": "function normalise(value, values)"
+          },
+          {
+            "kind": "function",
+            "name": "localCalendarDate",
+            "parent": "",
+            "signature": "function localCalendarDate(value)"
+          },
+          {
+            "kind": "function",
+            "name": "analyseRegistry",
+            "parent": "",
+            "signature": "export function analyseRegistry(data, now = new Date())"
+          },
+          {
+            "kind": "function",
+            "name": "numberWord",
+            "parent": "",
+            "signature": "function numberWord(count)"
+          },
+          {
+            "kind": "function",
+            "name": "dateAsOf",
+            "parent": "",
+            "signature": "function dateAsOf(value)"
+          },
+          {
+            "kind": "function",
+            "name": "renderBars",
+            "parent": "",
+            "signature": "function renderBars(items, value, label)"
+          },
+          {
+            "kind": "function",
+            "name": "render",
+            "parent": "",
+            "signature": "function render(result)"
+          },
+          {
+            "kind": "function",
+            "name": "loadAnalysis",
+            "parent": "",
+            "signature": "async function loadAnalysis()"
+          }
+        ]
+      },
+      {
+        "path": "src/app.js",
+        "symbols": [
+          {
+            "kind": "const",
+            "name": "$",
+            "parent": "",
+            "signature": "const $ = (selector)"
+          },
+          {
+            "kind": "function",
+            "name": "letterId",
+            "parent": "",
+            "signature": "function letterId(letter, view)"
+          },
+          {
+            "kind": "function",
+            "name": "renderLetterNav",
+            "parent": "",
+            "signature": "function renderLetterNav(groups)"
+          },
+          {
+            "kind": "function",
+            "name": "keepsPeriod",
+            "parent": "",
+            "signature": "function keepsPeriod(period)"
+          },
+          {
+            "kind": "function",
+            "name": "keepsProduct",
+            "parent": "",
+            "signature": "function keepsProduct(product)"
+          },
+          {
+            "kind": "function",
+            "name": "visibleProducts",
+            "parent": "",
+            "signature": "function visibleProducts()"
+          },
+          {
+            "kind": "function",
+            "name": "sourcesFor",
+            "parent": "",
+            "signature": "function sourcesFor(periods)"
+          },
+          {
+            "kind": "function",
+            "name": "renderPeriod",
+            "parent": "",
+            "signature": "function renderPeriod(period, max, asOf)"
+          },
+          {
+            "kind": "function",
+            "name": "renderIdentity",
+            "parent": "",
+            "signature": "function renderIdentity(product)"
+          },
+          {
+            "kind": "function",
+            "name": "renderNote",
+            "parent": "",
+            "signature": "function renderNote(product)"
+          },
+          {
+            "kind": "function",
+            "name": "renderTable",
+            "parent": "",
+            "signature": "function renderTable(groups)"
+          },
+          {
+            "kind": "function",
+            "name": "renderTimeline",
+            "parent": "",
+            "signature": "function renderTimeline(groups)"
+          },
+          {
+            "kind": "function",
+            "name": "render",
+            "parent": "",
+            "signature": "function render()"
+          },
+          {
+            "kind": "function",
+            "name": "load",
+            "parent": "",
+            "signature": "async function load()"
+          }
+        ]
+      },
+      {
+        "path": "src/dates.js",
+        "symbols": [
+          {
+            "kind": "function",
+            "name": "parseDate",
+            "parent": "",
+            "signature": "export function parseDate(value)"
+          },
+          {
+            "kind": "function",
+            "name": "monthDiff",
+            "parent": "",
+            "signature": "export function monthDiff(start, end)"
+          },
+          {
+            "kind": "function",
+            "name": "durationLabel",
+            "parent": "",
+            "signature": "export function durationLabel(months)"
+          },
+          {
+            "kind": "function",
+            "name": "currentThenChronological",
+            "parent": "",
+            "signature": "export function currentThenChronological(periods)"
+          },
+          {
+            "kind": "function",
+            "name": "productSortName",
+            "parent": "",
+            "signature": "export function productSortName(name)"
+          },
+          {
+            "kind": "function",
+            "name": "alphabeticalProducts",
+            "parent": "",
+            "signature": "export function alphabeticalProducts(groups)"
+          },
+          {
+            "kind": "function",
+            "name": "productLetter",
+            "parent": "",
+            "signature": "export function productLetter(name)"
+          },
+          {
+            "kind": "function",
+            "name": "dateLabel",
+            "parent": "",
+            "signature": "export function dateLabel(value, precision, qualifier)"
+          }
+        ]
+      },
+      {
+        "path": "src/former-site-names.js",
+        "symbols": [
+          {
+            "kind": "function",
+            "name": "rotateFormerSiteNames",
+            "parent": "",
+            "signature": "export function rotateFormerSiteNames()"
+          }
+        ]
+      }
+    ]
+  },
+  "tests": [
+    "tests/analysis.test.js",
+    "tests/data.test.js",
+    "tests/logo-sync.test.js"
+  ],
+  "operations": [
+    ".gitea/workflows/sync-authoritative-logos.yml"
+  ],
+  "limitations": {
+    "unparsed_languages": [],
+    "excluded_dirs": [],
+    "code_map_truncated": false,
+    "code_map_symbols_capped": true,
+    "tracked_files_only": true
+  },
+  "generated": {
+    "source_commit": "18f2db685e76c94d98005dca7d6f5f78ac445566",
+    "content_hash": "f2bd79d04ab45180",
+    "generator": "navgen"
+  }
+}
